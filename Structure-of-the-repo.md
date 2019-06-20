@@ -30,7 +30,7 @@ The overall folder structure is shown below. Each section will be expounded upon
 ├── Makefile
 ├── src
 │   ├── Makefile
-│   ├── RLalgos.py
+│   ├── paper1.py
 │   ├── lib
 │   ├── logs
 │   └── modules
@@ -46,12 +46,12 @@ One line descriptions of the programming structure is as follows:
 - `installers` contains specific installers that are needed for this program. These will be installed through the `pip` installer within the current virtual environment
 - `models` contains saved models for distribution
 - `results` contains all results that will be generated
-- `src` is the location where all your code is located. It is also the location from where you will fun various tests
+- `src` is the location where all your code is located. It is also the location from where you will run various tests
    - `Makefile` allows you to specify different ways of running code
-   - `RLalgos.py` is the main program that can deploy any module of your choosing
+   - `paper1.py` is the main program that can deploy any module of your choosing
    - `lib` contains libraries used by other parts of the program
    - `logs` contains libraries for logging, and also all log files are rendered here
-   - `modules` contains modules which can be run independently on one another. You should put different types if optimization code here
+   - `modules` contains modules which can be run independently on one another. You should put different types of optimization code here
 - `tests` contains unit tests for various purposes
 
 ## The functional abstraction
