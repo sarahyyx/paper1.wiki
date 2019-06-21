@@ -12,7 +12,7 @@ to the associated API for each module.
 | Type | Information                                                            |
 |------|------------------------------------------------------------------------|
 | Path | [`modules/table1.py`](../blob/master/src/modules/table1/table1.py) |
-| API  | [link](https://github.com/sarahyyx/paper1/modules.table1.html)                  |
+| API  | [link](https://github.com/sarahyyx/paper1//docs/modules.table1.html)                  |
 
 #### Description 
 
