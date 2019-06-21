@@ -28,7 +28,7 @@ This module will generate two tables in the database that will provide the sampl
 | Type | Information                                                            |
 |------|------------------------------------------------------------------------|
 | Path | [`modules/fig1.py`](../blob/master/src/modules/fig1/fig1.py) |
-| API  | [link](https://github.com/sarahyyx/paper1/modules.fig1.html)                  |
+| API  | [link](https://sarahyyx.github.io/paper1/modules.fig1.html)                  |
 
 #### Description 
 
@@ -41,7 +41,7 @@ This module uses the sample population from the table1 module to generate the pe
 | Type | Information                                                            |
 |------|------------------------------------------------------------------------|
 | Path | [`modules/table2.py`](../blob/master/src/modules/table2/table2.py) |
-| API  | [link](https://github.com/sarahyyx/paper1/modules.table2.html)                  |
+| API  | [link](https://sarahyyx.github.io/paper1/modules.table2.html)                  |
 
 #### Description 
 
@@ -54,7 +54,7 @@ This module extracts the users diagnosed with SUD from the sample population, ca
 | Type | Information                                                            |
 |------|------------------------------------------------------------------------|
 | Path | [`modules/table3.py`](../blob/master/src/modules/table3/table3.py) |
-| API  | [link](https://github.com/sarahyyx/paper1/modules.table3.html)                  |
+| API  | [link](https://sarahyyx.github.io/paper1/modules.table3.html)                  |
 
 #### Description 
 
@@ -67,7 +67,7 @@ This module performs a logistic regression of substance use disorder (SUD) diagn
 | Type | Information                                                            |
 |------|------------------------------------------------------------------------|
 | Path | [`modules/table4.py`](../blob/master/src/modules/table4/table4.py) |
-| API  | [link](https://github.com/sarahyyx/paper1/modules.table4.html)                  |
+| API  | [link](https://sarahyyx.github.io/paper1/modules.table4.html)                  |
 
 #### Description 
 
