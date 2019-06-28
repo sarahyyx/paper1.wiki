@@ -46,7 +46,8 @@ This module uses the sample population from the table1 module to generate the pe
 
 #### Description 
 
-This module extracts the users diagnosed with SUD from the sample population, categorises them into various substance categories, then generates the prevalence (in %) of each substance category in Table 2. A new table sarah.test4 is also created that provides this information.
+This module extracts the users diagnosed with SUD from the sample population, categorises them into various substance categories, then generates the prevalence (in %) of each substance category in Table 2. A table that provides this information is also created:
+ - sarah.test4
 
 # `table3`
 
