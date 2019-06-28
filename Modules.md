@@ -17,8 +17,8 @@ to the associated API for each module.
 #### Description 
 
 This module will generate two tables in the database that will provide the sample population needed for Table 1:
- - sarah.newtable1data
- - sarah.diagnoses
+ - sarah.test2
+ - sarah.test3
 
 
 # `fig1`
