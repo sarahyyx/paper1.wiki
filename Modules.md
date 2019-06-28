@@ -16,7 +16,8 @@ to the associated API for each module.
 
 #### Description 
 
-This module will generate two tables in the database that will provide the sample population needed for Table 1:
+This module will generate two tables in the database that contains sample population needed for Table 1
+as well as the mental disorder diagnoses for each user in the sample population:
  - sarah.test2
  - sarah.test3
 
@@ -45,7 +46,7 @@ This module uses the sample population from the table1 module to generate the pe
 
 #### Description 
 
-This module extracts the users diagnosed with SUD from the sample population, categorises them into various substance categories, then generates the prevalence (in %) of each substance category in Table 2.
+This module extracts the users diagnosed with SUD from the sample population, categorises them into various substance categories, then generates the prevalence (in %) of each substance category in Table 2. A new table sarah.test4 is also created that provides this information.
 
 # `table3`
 
